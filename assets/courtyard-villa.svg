@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Courtyard villa arches and reflecting pool architectural study">
+  <defs>
+    <linearGradient id="plaster" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7E0D5"/>
+      <stop offset="100%" stop-color="#C8BDB0"/>
+    </linearGradient>
+    <linearGradient id="pool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3A3D38"/>
+      <stop offset="100%" stop-color="#1E201D"/>
+    </linearGradient>
+    <linearGradient id="archLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6EDE0"/>
+      <stop offset="100%" stop-color="#B9A68F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#plaster)"/>
+
+  <!-- Three minimalist limewash arches -->
+  <g>
+    <path d="M120,620 L120,310 A140,140 0 0 1 400,310 L400,620 Z" fill="#2A2723"/>
+    <path d="M165,620 L165,335 A95,95 0 0 1 355,335 L355,620 Z" fill="url(#archLight)" fill-opacity="0.88"/>
+
+    <path d="M460,620 L460,310 A140,140 0 0 1 740,310 L740,620 Z" fill="#2A2723"/>
+    <path d="M505,620 L505,335 A95,95 0 0 1 695,335 L695,620 Z" fill="url(#archLight)" fill-opacity="0.72"/>
+
+    <path d="M800,620 L800,310 A140,140 0 0 1 1080,310 L1080,620 Z" fill="#2A2723"/>
+    <path d="M845,620 L845,335 A95,95 0 0 1 1035,335 L1035,620 Z" fill="url(#archLight)" fill-opacity="0.58"/>
+  </g>
+
+  <!-- Floor & basalt reflecting pool -->
+  <rect x="0" y="620" width="1200" height="280" fill="#B5AB9D"/>
+  <rect x="120" y="665" width="960" height="175" fill="url(#pool)"/>
+  <!-- Subtle water reflections of arches -->
+  <g fill="#E7D7BE" fill-opacity="0.16">
+    <path d="M165,665 L355,665 L355,795 A95,45 0 0 1 165,795 Z"/>
+    <path d="M505,665 L695,665 L695,785 A95,40 0 0 1 505,785 Z"/>
+    <path d="M845,665 L1035,665 L1035,775 A95,36 0 0 1 845,775 Z"/>
+  </g>
+  <line x1="120" y1="620" x2="1080" y2="620" stroke="#1F1D1A" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <text x="120" y="88" fill="#5A5348" font-family="DM Sans, Arial, sans-serif" font-size="14" letter-spacing="3">ELEVATION B-02 · LIMEWASH COLONNADE &amp; BASALT COURT</text>
+</svg>

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kora Atelier — Minimalist architecture and luxury interior design practice based in Mumbai and Goa." />
+  <title>Kora Atelier — Architecture &amp; Interior Design</title>
+
+  <!-- Google Fonts: Instrument Serif (sharp architectural serif) + DM Sans (clean Swiss sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preload" as="image" href="assets/hero-architecture.svg" type="image/svg+xml" fetchpriority="high" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Kora Atelier Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-word">KORA <span>ATELIER</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#work">Selected Work</a>
+        <a href="#disciplines">Disciplines</a>
+        <a href="#process">Process</a>
+        <a href="#studio">Studio</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-light-outline btn-sm" data-open-inquiry>Start a Project</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile / Tablet Navigation Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" hidden></div>
+  <aside class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+    <div class="mobile-nav-head">
+      <span class="brand-word">KORA <span>ATELIER</span></span>
+      <button class="menu-close" id="menuClose" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#work">Selected Work</a>
+      <a href="#disciplines">Disciplines</a>
+      <a href="#process">Process</a>
+      <a href="#studio">Studio &amp; Contact</a>
+    </nav>
+    <div class="mobile-nav-footer">
+      <button class="btn btn-solid-light btn-block" data-open-inquiry>Start a Project</button>
+      <a href="tel:+912248901122" class="btn btn-light-outline btn-block">+91 22 4890 1122</a>
+      <p class="mobile-nav-meta">Mumbai · Assagao, Goa<br />By appointment only</p>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- Dark Gallery Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-meta-row">
+          <span class="meta-label">Architecture &amp; Spatial Interiors</span>
+          <span class="meta-label">19.0760° N, 72.8777° E — Mumbai · Goa</span>
+        </div>
+
+        <h1 class="hero-title">
+          Spaces shaped by <em>light,</em> stone &amp; quiet permanence.
+        </h1>
+
+        <div class="hero-bottom-grid">
+          <p class="hero-desc">
+            We design private residences, coastal villas, and considered hospitality environments rooted in tactile materials, natural ventilation, and disciplined restraint.
+          </p>
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-solid-light">View Selected Work</a>
+            <button class="btn btn-light-outline" data-open-inquiry>Inquire</button>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <img
+            src="assets/hero-architecture.svg"
+            alt="Minimalist double-height living room with travertine stone floors, board-formed concrete walls, and golden sunlight"
+            width="1600"
+            height="900"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+          />
+          <figcaption>
+            <span>01 / Featured Residence — Malabar Hill Penthouse, Mumbai</span>
+            <span>6,400 sq ft · Completed 2026</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Figures Bar -->
+    <section class="stats-bar" aria-label="Practice overview">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <strong>14+</strong>
+          <span>Years of Practice</span>
+        </div>
+        <div class="stat-item">
+          <strong>38</strong>
+          <span>Completed Spaces</span>
+        </div>
+        <div class="stat-item">
+          <strong>420k</strong>
+          <span>Square Feet Built</span>
+        </div>
+        <div class="stat-item">
+          <strong>06</strong>
+          <span>Design Awards</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Light Travertine Section: Filterable Selected Works -->
+    <section class="section light-surface" id="work">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-index">01 — Archive</span>
+            <h2>Selected Work</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All (4)</button>
+            <button class="filter-btn" role="tab" aria-selected="false" data-filter="residential">Residential</button>
+            <button class="filter-btn" role="tab" aria-selected="false" data-filter="hospitality">Hospitality</button>
+            <button class="filter-btn" role="tab" aria-selected="false" data-filter="commercial">Commercial</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal" data-category="residential" data-project="malabar">
+            <div class="project-img-wrap">
+              <img src="assets/hero-architecture.svg" alt="Malabar Hill Penthouse double-height travertine living room" width="1600" height="900" loading="lazy" decoding="async" />
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Malabar Hill Penthouse</h3>
+                <p>Mumbai · Residential</p>
+              </div>
+              <span class="project-year">2026</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="hospitality" data-project="assagao">
+            <div class="project-img-wrap">
+              <img src="assets/courtyard-villa.svg" alt="Casa Verda courtyard villa with limewash arches and reflecting pool" width="1200" height="900" loading="lazy" decoding="async" />
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Casa Verda Retreat</h3>
+                <p>Assagao, Goa · Hospitality</p>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="residential" data-project="bengaluru">
+            <div class="project-img-wrap">
+              <img src="assets/monolith-kitchen.svg" alt="Minimalist dark marble island kitchen with smoked oak cabinetry" width="1200" height="900" loading="lazy" decoding="async" />
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>The Monolith Residence</h3>
+                <p>Sadashivanagar, Bengaluru · Residential</p>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="commercial" data-project="bandra">
+            <div class="project-img-wrap">
+              <img src="assets/courtyard-villa.svg" alt="Quiet architectural gallery space with basalt stone floors and arches" width="1200" height="900" loading="lazy" decoding="async" />
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Sora Gallery &amp; Salon</h3>
+                <p>Bandra West, Mumbai · Commercial</p>
+              </div>
+              <span class="project-year">2024</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark Section: Disciplines -->
+    <section class="section dark-surface" id="disciplines">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-index">02 — Capabilities</span>
+            <h2>Disciplines</h2>
+          </div>
+          <p class="head-copy">
+            From raw land assessment to custom bronze door hardware, we lead every layer of a project under one studio roof.
+          </p>
+        </div>
+
+        <div class="disciplines-list">
+          <div class="discipline-row reveal">
+            <span class="d-num">01</span>
+            <h3>Architecture &amp; Master Planning</h3>
+            <p>Site-responsive private homes, coastal villas, and boutique retreats crafted around climate, light, and shadow.</p>
+          </div>
+          <div class="discipline-row reveal">
+            <span class="d-num">02</span>
+            <h3>Interior Architecture</h3>
+            <p>Spatial flow, bespoke millwork, monolithic stone kitchens, limewash plaster finishes, and gallery-calm rooms.</p>
+          </div>
+          <div class="discipline-row reveal">
+            <span class="d-num">03</span>
+            <h3>Custom Furniture &amp; Objects</h3>
+            <p>One-off dining tables, travertine plinths, linen upholstery, and joinery fabricated with regional master artisans.</p>
+          </div>
+          <div class="discipline-row reveal">
+            <span class="d-num">04</span>
+            <h3>Lighting &amp; Art Curation</h3>
+            <p>Architectural daylighting studies, warm evening layers, and sourcing of contemporary Indian sculpture and ceramics.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Light Travertine Section: Process -->
+    <section class="section light-surface" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-index">03 — Approach</span>
+            <h2>How We Work</h2>
+          </div>
+          <p class="head-copy">A transparent, four-phase cadence tailored for discerning homeowners, developers, and founders.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card reveal">
+            <span class="p-step">Phase 01</span>
+            <h3>Brief &amp; Site Study</h3>
+            <p>Deep conversations on how you live, sun-path mapping, budget calibration, and spatial programming.</p>
+            <span class="p-time">Weeks 1 – 3</span>
+          </article>
+          <article class="process-card reveal">
+            <span class="p-step">Phase 02</span>
+            <h3>Concept &amp; Materiality</h3>
+            <p>Architectural massing, physical stone and timber sample boards, volumetric renders, and lighting intent.</p>
+            <span class="p-time">Weeks 4 – 8</span>
+          </article>
+          <article class="process-card reveal">
+            <span class="p-step">Phase 03</span>
+            <h3>Detailing &amp; Drawings</h3>
+            <p>Construction-ready joinery, MEP coordination, contractor tendering, and bespoke furniture specifications.</p>
+            <span class="p-time">Weeks 9 – 14</span>
+          </article>
+          <article class="process-card reveal">
+            <span class="p-step">Phase 04</span>
+            <h3>Site Oversight &amp; Styling</h3>
+            <p>Regular site reviews, quality sign-offs, final furniture placement, art hanging, and calm handover.</p>
+            <span class="p-time">Build Duration</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark Section: Studio Callout -->
+    <section class="section dark-surface cta-section" id="studio">
+      <div class="container cta-inner reveal">
+        <span class="section-index">04 — Commission</span>
+        <h2>Building something enduring? Let’s begin with a conversation.</h2>
+        <p>We accept four to six new architectural and interior commissions each year across India and South Asia.</p>
+        <div class="cta-actions">
+          <button class="btn btn-solid-light btn-lg" data-open-inquiry>Start a Project Inquiry</button>
+          <a href="mailto:studio@koraatelier.example" class="btn btn-light-outline btn-lg">studio@koraatelier.example</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Dark Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <span class="brand-word footer-brand">KORA <span>ATELIER</span></span>
+        <p class="footer-note">Architecture, interiors, and bespoke objects shaped by material honesty.</p>
+      </div>
+
+      <div>
+        <h4>Mumbai Studio</h4>
+        <p>14, Kala Ghoda Heritage Precinct<br />Fort, Mumbai 400001<br /><a href="tel:+912248901122">+91 22 4890 1122</a></p>
+      </div>
+
+      <div>
+        <h4>Goa Studio</h4>
+        <p>House No. 482, Bouta Waddo<br />Assagao, North Goa 403507<br /><a href="mailto:studio@koraatelier.example">studio@koraatelier.example</a></p>
+      </div>
+
+      <div>
+        <h4>Index</h4>
+        <ul class="footer-links">
+          <li><a href="#work">Selected Work</a></li>
+          <li><a href="#disciplines">Disciplines</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#top">Back to Top ↑</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2027</span> Kora Atelier. Portfolio demo concept.</p>
+      <div class="footer-socials">
+        <a href="#top">Instagram</a>
+        <a href="#top">Architectural Digest</a>
+        <a href="#top">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Lightbox Modal -->
+  <div class="modal-overlay" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+    <div class="modal-card modal-wide">
+      <button class="modal-close" id="closeProjectModal" aria-label="Close case study">&times;</button>
+      <div class="case-study-layout">
+        <div class="case-study-img">
+          <img id="csImage" src="" alt="" />
+        </div>
+        <div class="case-study-body">
+          <span class="section-index" id="csMeta"></span>
+          <h2 id="csTitle"></h2>
+          <p id="csSummary"></p>
+          <dl class="cs-specs">
+            <div><dt>Location</dt><dd id="csLocation"></dd></div>
+            <div><dt>Area</dt><dd id="csArea"></dd></div>
+            <div><dt>Year</dt><dd id="csYear"></dd></div>
+            <div><dt>Materials</dt><dd id="csMaterials"></dd></div>
+          </dl>
+          <button class="btn btn-solid-dark btn-block" id="csInquireBtn">Discuss a Similar Project</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Inquiry Modal -->
+  <div class="modal-overlay" id="inquiryModal" hidden role="dialog" aria-modal="true" aria-labelledby="inquiryTitle">
+    <div class="modal-card modal-dark">
+      <button class="modal-close dark" id="closeInquiry" aria-label="Close inquiry form">&times;</button>
+
+      <div id="inquiryFormView">
+        <span class="section-index">New Commission</span>
+        <h2 id="inquiryTitle">Tell us about your space.</h2>
+        <p class="modal-sub">Our principal architects review every brief and respond within two business days.</p>
+
+        <form id="inquiryForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="clientName">Name *</label>
+              <input type="text" id="clientName" placeholder="e.g., Rohan Mehta" required />
+            </div>
+            <div class="form-group">
+              <label for="clientEmail">Email or Phone *</label>
+              <input type="text" id="clientEmail" placeholder="+91 98200 00000" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="projectType">Typology</label>
+              <select id="projectType">
+                <option value="Private Residence">Private Residence</option>
+                <option value="Coastal Villa">Coastal Villa</option>
+                <option value="Hospitality / Boutique Hotel">Hospitality / Boutique Hotel</option>
+                <option value="Gallery / Workspace">Gallery / Workspace</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="projectArea">Approximate Area</label>
+              <select id="projectArea">
+                <option value="Under 1,500 sq ft">Under 1,500 sq ft</option>
+                <option value="1,500 – 3,500 sq ft">1,500 – 3,500 sq ft</option>
+                <option value="3,500 – 7,000 sq ft">3,500 – 7,000 sq ft</option>
+                <option value="7,000+ sq ft">7,000+ sq ft</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="projectBudget">Estimated Budget</label>
+              <select id="projectBudget">
+                <option value="₹25L – ₹50L">₹25L – ₹50L</option>
+                <option value="₹50L – ₹1.2 Cr">₹50L – ₹1.2 Cr</option>
+                <option value="₹1.2 Cr – ₹3 Cr">₹1.2 Cr – ₹3 Cr</option>
+                <option value="₹3 Cr+">₹3 Cr+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="projectCity">Site Location</label>
+              <input type="text" id="projectCity" placeholder="e.g., Goa, Mumbai, Bengaluru" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="projectBrief">Brief Notes</label>
+            <textarea id="projectBrief" rows="2" placeholder="Timeline, site stage, or spatial vision..."></textarea>
+          </div>
+
+          <p class="form-error" id="inquiryError" role="alert" hidden></p>
+          <button type="submit" class="btn btn-solid-light btn-block">Submit Commission Brief</button>
+          <p class="demo-note">Demo inquiry form — no real submission is sent.</p>
+        </form>
+      </div>
+
+      <div id="inquirySuccessView" class="inquiry-success" hidden>
+        <span class="section-index">Brief Received</span>
+        <h2>Thank you for reaching out.</h2>
+        <p id="inquirySummary"></p>
+        <button class="btn btn-solid-light" id="doneInquiryBtn">Return to Studio</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
